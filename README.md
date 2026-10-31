@@ -13,6 +13,8 @@
 <p align="center">
   <a href="./Tanmay_Patil_AI_Dev.pdf"><img src="./assets/contact-resume-2026.svg" alt="View resume" height="30" /></a>
   &nbsp;&nbsp;
+  <a href="https://tanmay4806w.github.io/"><img src="./assets/contact-portfolio-2026.svg" alt="Visit portfolio" height="30" /></a>
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/tanmay-patil-805049250/"><img src="./assets/contact-linkedin-2026.svg" alt="LinkedIn profile" height="30" /></a>
   &nbsp;&nbsp;
   <a href="mailto:patiltanmay019@gmail.com"><img src="./assets/contact-email-2026.svg" alt="Send email" height="30" /></a>
