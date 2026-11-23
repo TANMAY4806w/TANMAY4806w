@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#222a25"/><stop offset="1" stop-color="#111613"/></linearGradient></defs>
+  <rect width="600" height="190" rx="16" fill="url(#g)"/>
+  <circle cx="120" cy="40" r="104" fill="#9fb59c" opacity=".08"/><circle cx="550" cy="178" r="112" fill="#d98c68" opacity=".07"/>
+  <rect x="42" y="38" width="180" height="114" rx="10" fill="#1b241e" stroke="#536759"/>
+  <polygon points="62,60 130,48 180,90 140,132 80,120" fill="none" stroke="#d98c68" stroke-width="2" stroke-dasharray="4 2"/>
+  <rect x="95" y="70" width="35" height="45" rx="4" fill="none" stroke="#9fb59c" stroke-width="1.8"/>
+  <text x="54" y="142" fill="#d98c68" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1">GEOFENCE ACTIVE</text>
+  <rect x="250" y="38" width="305" height="114" rx="12" fill="#29342d" stroke="#536759"/>
+  <text x="270" y="66" fill="#c8d3c4" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">EDGE VIDEO ANALYTICS</text>
+  <text x="270" y="104" fill="#e8e2d1" font-family="ui-monospace,monospace" font-size="24">&lt;25MS TENSORRT</text>
+  <path d="M270 124h250" stroke="#536759" stroke-width="5" stroke-linecap="round"/><path d="M270 124h200" stroke="#9fb59c" stroke-width="5" stroke-linecap="round"/>
+  <text x="42" y="27" fill="#e8e2d1" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">ZERO-LAG RTSP · YOLOv8 · BYTETRACK</text>
+</svg>

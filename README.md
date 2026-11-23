@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="./Tanmay_Patil_AI_Dev.pdf"><img src="./assets/contact-resume-2026.svg" alt="View resume" height="30" /></a>
+  <a href="./Tanmay_Patil_AI_ML_Engineer.pdf"><img src="./assets/contact-resume-2026.svg" alt="View resume" height="30" /></a>
   &nbsp;&nbsp;
   <a href="https://tanmay4806w.github.io/"><img src="./assets/contact-portfolio-2026.svg" alt="Visit portfolio" height="30" /></a>
   &nbsp;&nbsp;
@@ -22,69 +22,95 @@
 
 ## Selected work
 
-<p><sub>THREE WAYS I BUILD AI INTO SOMETHING USEFUL</sub></p>
+<p><sub>PRODUCTION AI SYSTEMS · AGENTIC WORKFLOWS · MULTIMODAL PRODUCTS</sub></p>
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/project-resume.svg" alt="Resume document and AI workflow illustration" width="100%" /></a><br />
-      <sub>01 &nbsp;·&nbsp; GENERATIVE AI</sub>
-      <h3>AI Resume Architect</h3>
-      Turns a job description and your experience into a tailored resume, with polished PDF and DOCX exports.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; GEMINI &nbsp;·&nbsp; STREAMLIT</sub><br /><br />
-      <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/button-project.svg" alt="Open AI Resume Architect" height="30" /></a>
+      <a href="https://github.com/TANMAY4806w/cynbit-autoscope-ai"><img src="./assets/project-cynbit.svg" alt="Cynbit AutoScope AI Architecture Illustration" width="100%" /></a><br />
+      <sub>01 &nbsp;·&nbsp; AUTONOMOUS AGENTS</sub>
+      <h3>Cynbit AutoScope AI</h3>
+      Autonomous cloud solutions architect and SOW synthesizer converting enterprise requirements into validated architecture blueprints and Mermaid topologies.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; REACT 19 &nbsp;·&nbsp; MERMAID</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/cynbit-autoscope-ai"><img src="./assets/button-project.svg" alt="Open Cynbit AutoScope AI" height="30" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/TANMAY4806w/vidyasathi"><img src="./assets/project-vidyasathi.svg" alt="VidyaSathi Multimodal Screening Illustration" width="100%" /></a><br />
+      <sub>02 &nbsp;·&nbsp; MULTIMODAL AI</sub>
+      <h3>VidyaSathi</h3>
+      15-minute gamified multimodal early screening engine evaluating learning disabilities through real-time speech/phonological analysis & automated IEP copilot. Built for Prasunex Innovathon 2026.
+      <br /><br /><sub>TYPESCRIPT &nbsp;·&nbsp; NEXT.JS &nbsp;·&nbsp; GEMINI API &nbsp;·&nbsp; WEB AUDIO</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/vidyasathi"><img src="./assets/button-project.svg" alt="Open VidyaSathi" height="30" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/TANMAY4806w/treesense-imaging"><img src="./assets/project-treesense.svg" alt="Aerial forest map and tree canopy scan illustration" width="100%" /></a><br />
-      <sub>02 &nbsp;·&nbsp; COMPUTER VISION</sub>
+      <sub>03 &nbsp;·&nbsp; COMPUTER VISION</sub>
       <h3>TreeSense Imaging</h3>
-      Reads aerial imagery for tree counts and vegetation insights, then helps map paths through forest areas.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; YOLOv8 &nbsp;·&nbsp; STREAMLIT</sub><br /><br />
+      Aerial forestry intelligence platform combining YOLOv11m and SAHI sliced tiling to detect small tree canopies across gigapixel drone orthomosaics with NDVI/VARI spectral indices.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; YOLOV11M &nbsp;·&nbsp; SAHI &nbsp;·&nbsp; NEXT.JS 16</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/treesense-imaging"><img src="./assets/button-project.svg" alt="Open TreeSense Imaging" height="30" /></a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/TANMAY4806w/FAKE_NEWS_DET_REACT"><img src="./assets/project-fakenews.svg" alt="Article and verification search illustration" width="100%" /></a><br />
-      <sub>03 &nbsp;·&nbsp; APPLIED ML</sub>
-      <h3>Hybrid Fake News Detector</h3>
-      Pairs a machine-learning classifier with web verification in a full-stack fact-checking experience.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; FLASK &nbsp;·&nbsp; REACT</sub><br /><br />
-      <a href="https://github.com/TANMAY4806w/FAKE_NEWS_DET_REACT"><img src="./assets/button-project.svg" alt="Open Hybrid Fake News Detector" height="30" /></a>
+      <a href="https://github.com/TANMAY4806w/ClauseGuard_AI"><img src="./assets/project-clauseguard.svg" alt="ClauseGuard AI Contract Intelligence Illustration" width="100%" /></a><br />
+      <sub>04 &nbsp;·&nbsp; AGENTIC RAG &amp; MCP</sub>
+      <h3>ClauseGuard AI</h3>
+      Autonomous legal contract risk intelligence microservice auditing atomic clauses via specialized MCP tools, Qdrant hybrid retrieval, FlashRank reranking, and Ragas evaluation benchmarks.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; LANGGRAPH &nbsp;·&nbsp; QDRANT &nbsp;·&nbsp; RAGAS &nbsp;·&nbsp; MCP</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/ClauseGuard_AI"><img src="./assets/button-project.svg" alt="Open ClauseGuard AI" height="30" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/TANMAY4806w/SafeVision_AI"><img src="./assets/project-safevision.svg" alt="SafeVision AI Edge Video Analytics Illustration" width="100%" /></a><br />
+      <sub>05 &nbsp;·&nbsp; EDGE VIDEO ANALYTICS</sub>
+      <h3>SafeVision AI</h3>
+      Industrial edge video analytics platform running zero-lag multi-threaded RTSP ingestion, custom YOLOv8 PPE detection, ByteTrack tracking, and sub-25ms TensorRT FP16 inference.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; YOLOV8 &nbsp;·&nbsp; BYTETRACK &nbsp;·&nbsp; TENSORRT &nbsp;·&nbsp; OPENCV</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/SafeVision_AI"><img src="./assets/button-project.svg" alt="Open SafeVision AI" height="30" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/project-resume.svg" alt="AI Resume Architect document illustration" width="100%" /></a><br />
+      <sub>06 &nbsp;·&nbsp; GENERATIVE AI</sub>
+      <h3>AI Resume Architect</h3>
+      Intelligent resume tailoring and ATS scoring engine matching candidate profiles to job descriptions with Gemini API and Pydantic schema validation.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; GEMINI &nbsp;·&nbsp; STREAMLIT &nbsp;·&nbsp; PYDANTIC</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/button-project.svg" alt="Open AI Resume Architect" height="30" /></a>
     </td>
   </tr>
 </table>
 
 ## Experience
 
-<sub>01 &nbsp;·&nbsp; MAR 2026 — PRESENT</sub>
+<sub>01 &nbsp;·&nbsp; MAR 2026 — OCT 2026</sub>
 
 ### AI Trainee · American Hairline
 
-Building internal AI products across multimodal image generation, agentic knowledge capture, meeting intelligence, and conversational order automation—connecting AI models to practical team workflows.
+Engineered internal enterprise AI systems including an agentic Knowledge OS (hybrid RAG with 0.89 Faithfulness on Ragas), custom Model Context Protocol (MCP) servers, multimodal hairstyle visualization pipelines, asynchronous meeting intelligence, and conversational ordering automations.
 
 <sub>02 &nbsp;·&nbsp; JUN 2025 — SEP 2025</sub>
 
 ### AI Developer Intern · Arkham Archives
 
-Built LLM-powered support chatbots and improved multi-turn prompts to make responses more relevant and consistent.
+Built domain-specific conversational systems with Hugging Face Transformers and engineered automated LLM-as-a-judge evaluation pipelines to benchmark hallucination rates and multi-turn response accuracy.
 
 ## Toolkit
 
 **AI & agents**<br />
-`LLMs` &nbsp; `RAG` &nbsp; `LangGraph` &nbsp; `Gemini` &nbsp; `OpenRouter` &nbsp; `Hugging Face` &nbsp; `MCP`
+`LLMs` &nbsp; `LangGraph` &nbsp; `Advanced RAG` &nbsp; `Model Context Protocol (MCP)` &nbsp; `Qdrant` &nbsp; `pgvector` &nbsp; `Ragas` &nbsp; `Gemini 1.5`
+
+**Vision & edge**<br />
+`YOLOv11` &nbsp; `YOLOv8` &nbsp; `SAHI Tiling` &nbsp; `ByteTrack` &nbsp; `OpenCV` &nbsp; `TensorRT` &nbsp; `ONNX Runtime` &nbsp; `Remote Sensing`
 
 **Apps & APIs**<br />
-`Python` &nbsp; `FastAPI` &nbsp; `Flask` &nbsp; `React` &nbsp; `Next.js` &nbsp; `Streamlit` &nbsp; `REST`
+`Python` &nbsp; `FastAPI` &nbsp; `TypeScript` &nbsp; `Next.js 16` &nbsp; `React 19` &nbsp; `Tailwind CSS` &nbsp; `Streamlit` &nbsp; `REST APIs`
 
-**Data & automation**<br />
-`PostgreSQL` &nbsp; `Supabase` &nbsp; `Firebase` &nbsp; `n8n` &nbsp; `Google Apps Script`
-
-**ML & delivery**<br />
-`Scikit-learn` &nbsp; `TensorFlow` &nbsp; `YOLOv8` &nbsp; `XGBoost` &nbsp; `Docker` &nbsp; `AWS` &nbsp; `Vercel`
+**Data & delivery**<br />
+`PyTorch` &nbsp; `Scikit-Learn` &nbsp; `XGBoost` &nbsp; `PostgreSQL` &nbsp; `Supabase` &nbsp; `Docker` &nbsp; `Linux VPS` &nbsp; `n8n`
 
 ## Education
 
 **B.Tech · Artificial Intelligence & Machine Learning**<br />
-ALDEL Institute’s St. John’s College of Engineering and Management · `2022–2026`<br />
+ALDEL Institute’s St. John’s College of Engineering and Management (University of Mumbai) · `2022–2026`<br />
 <sub>MAHARASHTRA, INDIA</sub>
 
 ---

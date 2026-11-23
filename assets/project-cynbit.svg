@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="190" viewBox="0 0 600 190">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#222a25"/><stop offset="1" stop-color="#111613"/></linearGradient></defs>
+  <rect width="600" height="190" rx="16" fill="url(#g)"/>
+  <circle cx="510" cy="50" r="88" fill="#d98c68" opacity=".08"/><circle cx="90" cy="160" r="95" fill="#9fb59c" opacity=".08"/>
+  <rect x="42" y="38" width="110" height="52" rx="8" fill="#29342d" stroke="#536759"/>
+  <text x="56" y="68" fill="#9fb59c" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">SPEC INGEST</text>
+  <path d="M152 64h42" stroke="#d98c68" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="194,61 200,64 194,67" fill="#d98c68"/>
+  <rect x="200" y="38" width="140" height="52" rx="8" fill="#29342d" stroke="#9fb59c"/>
+  <text x="214" y="68" fill="#e8e2d1" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">MULTI-AGENT SOW</text>
+  <path d="M340 64h42" stroke="#d98c68" stroke-width="2" stroke-dasharray="4 3"/>
+  <polygon points="382,61 388,64 382,67" fill="#d98c68"/>
+  <rect x="388" y="38" width="170" height="114" rx="12" fill="#29342d" stroke="#536759"/>
+  <text x="404" y="68" fill="#c8d3c4" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">TOPOLOGY MAP</text>
+  <text x="404" y="106" fill="#e8e2d1" font-family="ui-monospace,monospace" font-size="24">MERMAID</text>
+  <path d="M404 125h130" stroke="#536759" stroke-width="5" stroke-linecap="round"/><path d="M404 125h90" stroke="#d98c68" stroke-width="5" stroke-linecap="round"/>
+  <rect x="42" y="104" width="298" height="48" rx="8" fill="#1b241e" stroke="#536759" stroke-width="0.8"/>
+  <text x="56" y="133" fill="#c8d3c4" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">PYDANTIC V2 · FASTAPI · REACT 19</text>
+  <text x="42" y="27" fill="#e8e2d1" font-family="ui-monospace,monospace" font-size="12" letter-spacing="2">AUTONOMOUS ARCHITECT &amp; SOW SYNTHESIZER</text>
+</svg>
