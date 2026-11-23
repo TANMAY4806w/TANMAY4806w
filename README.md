@@ -30,7 +30,7 @@
       <a href="https://github.com/TANMAY4806w/cynbit-autoscope-ai"><img src="./assets/project-cynbit.svg" alt="Cynbit AutoScope AI Architecture Illustration" width="100%" /></a><br />
       <sub>01 &nbsp;·&nbsp; AUTONOMOUS AGENTS</sub>
       <h3>Cynbit AutoScope AI</h3>
-      Autonomous cloud solutions architect and SOW synthesizer converting enterprise requirements into validated architecture blueprints and Mermaid topologies.
+      Autonomous cloud architect &amp; SOW synthesizer converting enterprise specs into validated architecture blueprints and Mermaid topologies.
       <br /><br /><sub>PYTHON &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; REACT 19 &nbsp;·&nbsp; MERMAID</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/cynbit-autoscope-ai"><img src="./assets/button-project.svg" alt="Open Cynbit AutoScope AI" height="30" /></a>
     </td>
@@ -38,7 +38,7 @@
       <a href="https://github.com/TANMAY4806w/vidyasathi"><img src="./assets/project-vidyasathi.svg" alt="VidyaSathi Multimodal Screening Illustration" width="100%" /></a><br />
       <sub>02 &nbsp;·&nbsp; MULTIMODAL AI</sub>
       <h3>VidyaSathi</h3>
-      15-minute gamified multimodal early screening engine evaluating learning disabilities through real-time speech/phonological analysis & automated IEP copilot. Built for Prasunex Innovathon 2026.
+      15-minute multimodal early screening engine evaluating learning disabilities via real-time speech analysis and automated IEP copilot.
       <br /><br /><sub>TYPESCRIPT &nbsp;·&nbsp; NEXT.JS &nbsp;·&nbsp; GEMINI API &nbsp;·&nbsp; WEB AUDIO</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/vidyasathi"><img src="./assets/button-project.svg" alt="Open VidyaSathi" height="30" /></a>
     </td>
@@ -46,7 +46,7 @@
       <a href="https://github.com/TANMAY4806w/treesense-imaging"><img src="./assets/project-treesense.svg" alt="Aerial forest map and tree canopy scan illustration" width="100%" /></a><br />
       <sub>03 &nbsp;·&nbsp; COMPUTER VISION</sub>
       <h3>TreeSense Imaging</h3>
-      Aerial forestry intelligence platform combining YOLOv11m and SAHI sliced tiling to detect small tree canopies across gigapixel drone orthomosaics with NDVI/VARI spectral indices.
+      Aerial forestry intelligence platform combining YOLOv11m and SAHI sliced tiling to detect small tree canopies across gigapixel orthomosaics.
       <br /><br /><sub>PYTHON &nbsp;·&nbsp; YOLOV11M &nbsp;·&nbsp; SAHI &nbsp;·&nbsp; NEXT.JS 16</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/treesense-imaging"><img src="./assets/button-project.svg" alt="Open TreeSense Imaging" height="30" /></a>
     </td>
@@ -56,7 +56,7 @@
       <a href="https://github.com/TANMAY4806w/ClauseGuard_AI"><img src="./assets/project-clauseguard.svg" alt="ClauseGuard AI Contract Intelligence Illustration" width="100%" /></a><br />
       <sub>04 &nbsp;·&nbsp; AGENTIC RAG &amp; MCP</sub>
       <h3>ClauseGuard AI</h3>
-      Autonomous legal contract risk intelligence microservice auditing atomic clauses via specialized MCP tools, Qdrant hybrid retrieval, FlashRank reranking, and Ragas evaluation benchmarks.
+      Autonomous contract risk intelligence microservice auditing legal clauses via specialized MCP tools, Qdrant hybrid retrieval, and Ragas.
       <br /><br /><sub>PYTHON &nbsp;·&nbsp; LANGGRAPH &nbsp;·&nbsp; QDRANT &nbsp;·&nbsp; RAGAS &nbsp;·&nbsp; MCP</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/ClauseGuard_AI"><img src="./assets/button-project.svg" alt="Open ClauseGuard AI" height="30" /></a>
     </td>
@@ -64,15 +64,15 @@
       <a href="https://github.com/TANMAY4806w/SafeVision_AI"><img src="./assets/project-safevision.svg" alt="SafeVision AI Edge Video Analytics Illustration" width="100%" /></a><br />
       <sub>05 &nbsp;·&nbsp; EDGE VIDEO ANALYTICS</sub>
       <h3>SafeVision AI</h3>
-      Industrial edge video analytics platform running zero-lag multi-threaded RTSP ingestion, custom YOLOv8 PPE detection, ByteTrack tracking, and sub-25ms TensorRT FP16 inference.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; YOLOV8 &nbsp;·&nbsp; BYTETRACK &nbsp;·&nbsp; TENSORRT &nbsp;·&nbsp; OPENCV</sub><br /><br />
+      Industrial edge video analytics platform running zero-lag multi-threaded RTSP ingestion, custom YOLOv8 PPE detection, and TensorRT FP16.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; YOLOV8 &nbsp;·&nbsp; BYTETRACK &nbsp;·&nbsp; TENSORRT</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/SafeVision_AI"><img src="./assets/button-project.svg" alt="Open SafeVision AI" height="30" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/project-resume.svg" alt="AI Resume Architect document illustration" width="100%" /></a><br />
       <sub>06 &nbsp;·&nbsp; GENERATIVE AI</sub>
       <h3>AI Resume Architect</h3>
-      Intelligent resume tailoring and ATS scoring engine matching candidate profiles to job descriptions with Gemini API and Pydantic schema validation.
+      Intelligent resume tailoring and ATS scoring engine matching candidate profiles to job descriptions with Gemini API and Pydantic schemas.
       <br /><br /><sub>PYTHON &nbsp;·&nbsp; GEMINI &nbsp;·&nbsp; STREAMLIT &nbsp;·&nbsp; PYDANTIC</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/button-project.svg" alt="Open AI Resume Architect" height="30" /></a>
     </td>
