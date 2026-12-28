@@ -27,12 +27,12 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/TANMAY4806w/cynbit-autoscope-ai"><img src="./assets/project-cynbit.svg" alt="Cynbit AutoScope AI Architecture Illustration" width="100%" /></a><br />
-      <sub>01 &nbsp;·&nbsp; AUTONOMOUS AGENTS</sub>
-      <h3>Cynbit AutoScope AI</h3>
-      Autonomous cloud architect &amp; SOW synthesizer converting enterprise specs into validated architecture blueprints and Mermaid topologies.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; REACT 19 &nbsp;·&nbsp; MERMAID</sub><br /><br />
-      <a href="https://github.com/TANMAY4806w/cynbit-autoscope-ai"><img src="./assets/button-project.svg" alt="Open Cynbit AutoScope AI" height="30" /></a>
+      <a href="https://github.com/TANMAY4806w/brief-to-build"><img src="./assets/project-brieftobuild.svg" alt="BriefToBuild Architecture Illustration" width="100%" /></a><br />
+      <sub>01 &nbsp;·&nbsp; AGENTIC SOW PLATFORM</sub>
+      <h3>BriefToBuild</h3>
+      Zero-assumption scoping platform turning client briefs &amp; voice into quote-locked SOWs and Mermaid cloud architectures.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; FASTAPI &nbsp;·&nbsp; NEXT.JS 15 &nbsp;·&nbsp; PYDANTIC</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/brief-to-build"><img src="./assets/button-project.svg" alt="Open BriefToBuild" height="30" /></a>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/TANMAY4806w/vidyasathi"><img src="./assets/project-vidyasathi.svg" alt="VidyaSathi Multimodal Screening Illustration" width="100%" /></a><br />
@@ -56,7 +56,7 @@
       <a href="https://github.com/TANMAY4806w/ClauseGuard_AI"><img src="./assets/project-clauseguard.svg" alt="ClauseGuard AI Contract Intelligence Illustration" width="100%" /></a><br />
       <sub>04 &nbsp;·&nbsp; AGENTIC RAG &amp; MCP</sub>
       <h3>ClauseGuard AI</h3>
-      Autonomous contract risk intelligence microservice auditing legal clauses via specialized MCP tools, Qdrant hybrid retrieval, and Ragas.
+      Full-stack contract risk platform auditing PDFs via LangGraph reflection, 15 MCP tools, Qdrant, and AssemblyAI v3 voice.
       <br /><br /><sub>PYTHON &nbsp;·&nbsp; LANGGRAPH &nbsp;·&nbsp; QDRANT &nbsp;·&nbsp; RAGAS &nbsp;·&nbsp; MCP</sub><br /><br />
       <a href="https://github.com/TANMAY4806w/ClauseGuard_AI"><img src="./assets/button-project.svg" alt="Open ClauseGuard AI" height="30" /></a>
     </td>
@@ -69,12 +69,12 @@
       <a href="https://github.com/TANMAY4806w/SafeVision_AI"><img src="./assets/button-project.svg" alt="Open SafeVision AI" height="30" /></a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/project-resume.svg" alt="AI Resume Architect document illustration" width="100%" /></a><br />
-      <sub>06 &nbsp;·&nbsp; GENERATIVE AI</sub>
-      <h3>AI Resume Architect</h3>
-      Intelligent resume tailoring and ATS scoring engine matching candidate profiles to job descriptions with Gemini API and Pydantic schemas.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; GEMINI &nbsp;·&nbsp; STREAMLIT &nbsp;·&nbsp; PYDANTIC</sub><br /><br />
-      <a href="https://github.com/TANMAY4806w/ai-resume-architect"><img src="./assets/button-project.svg" alt="Open AI Resume Architect" height="30" /></a>
+      <a href="https://github.com/TANMAY4806w/scam-detector-capstone"><img src="./assets/project-fraudguard.svg" alt="FraudGuard AI Scam Classifier Illustration" width="100%" /></a><br />
+      <sub>06 &nbsp;·&nbsp; APPLIED ML &amp; NLP</sub>
+      <h3>FraudGuard AI</h3>
+      Multilingual financial scam &amp; anomaly classifier handling 95:5 class imbalance with SMOTE and sub-80ms FastAPI inference.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; XGBOOST &nbsp;·&nbsp; XLM-ROBERTA &nbsp;·&nbsp; FASTAPI</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/scam-detector-capstone"><img src="./assets/button-project.svg" alt="Open FraudGuard AI" height="30" /></a>
     </td>
   </tr>
 </table>
@@ -96,16 +96,16 @@ Built domain-specific conversational systems with Hugging Face Transformers and 
 ## Toolkit
 
 **AI & agents**<br />
-`LLMs` &nbsp; `LangGraph` &nbsp; `Advanced RAG` &nbsp; `Model Context Protocol (MCP)` &nbsp; `Qdrant` &nbsp; `pgvector` &nbsp; `Ragas` &nbsp; `Gemini 1.5`
+`LLMs` &nbsp; `LangGraph` &nbsp; `Advanced RAG` &nbsp; `Model Context Protocol (MCP)` &nbsp; `Qdrant` &nbsp; `FlashRank` &nbsp; `Ragas` &nbsp; `Gemini 2.5`
 
 **Vision & edge**<br />
 `YOLOv11` &nbsp; `YOLOv8` &nbsp; `SAHI Tiling` &nbsp; `ByteTrack` &nbsp; `OpenCV` &nbsp; `TensorRT` &nbsp; `ONNX Runtime` &nbsp; `Remote Sensing`
 
 **Apps & APIs**<br />
-`Python` &nbsp; `FastAPI` &nbsp; `TypeScript` &nbsp; `Next.js 16` &nbsp; `React 19` &nbsp; `Tailwind CSS` &nbsp; `Streamlit` &nbsp; `REST APIs`
+`Python` &nbsp; `FastAPI` &nbsp; `TypeScript` &nbsp; `Next.js 15/16` &nbsp; `React 19` &nbsp; `Tailwind CSS v4` &nbsp; `AssemblyAI` &nbsp; `REST APIs`
 
 **Data & delivery**<br />
-`PyTorch` &nbsp; `Scikit-Learn` &nbsp; `XGBoost` &nbsp; `PostgreSQL` &nbsp; `Supabase` &nbsp; `Docker` &nbsp; `Linux VPS` &nbsp; `n8n`
+`PyTorch` &nbsp; `Scikit-Learn` &nbsp; `XGBoost` &nbsp; `PostgreSQL` &nbsp; `Supabase` &nbsp; `Redis` &nbsp; `Docker` &nbsp; `AWS EC2`
 
 ## Education
 
