@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="./Tanmay_Patil_AI_ML_Engineer.pdf"><img src="./assets/contact-resume-2026.svg" alt="View resume" height="30" /></a>
+  <a href="./Tanmay_Patil_AI_Engineer.pdf"><img src="./assets/contact-resume-2026.svg" alt="View resume" height="30" /></a>
   &nbsp;&nbsp;
   <a href="https://tanmay4806w.github.io/"><img src="./assets/contact-portfolio-2026.svg" alt="Visit portfolio" height="30" /></a>
   &nbsp;&nbsp;
