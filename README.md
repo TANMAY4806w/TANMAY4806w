@@ -69,12 +69,12 @@
       <a href="https://github.com/TANMAY4806w/treesense-imaging"><img src="./assets/button-project.svg" alt="Open TreeSense Imaging" height="30" /></a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/TANMAY4806w/scam-detector-capstone"><img src="./assets/project-fraudguard.svg" alt="FraudGuard AI Scam Classifier Illustration" width="100%" /></a><br />
-      <sub>06 &nbsp;·&nbsp; APPLIED ML &amp; NLP</sub>
-      <h3>FraudGuard AI</h3>
-      Multilingual financial scam &amp; anomaly classifier handling 95:5 class imbalance with SMOTE and sub-80ms FastAPI inference.
-      <br /><br /><sub>PYTHON &nbsp;·&nbsp; XGBOOST &nbsp;·&nbsp; XLM-ROBERTA &nbsp;·&nbsp; FASTAPI</sub><br /><br />
-      <a href="https://github.com/TANMAY4806w/scam-detector-capstone"><img src="./assets/button-project.svg" alt="Open FraudGuard AI" height="30" /></a>
+      <a href="https://github.com/TANMAY4806w/IndicSupport_AI"><img src="./assets/project-indicsupport.svg" alt="IndicSupport AI MLOps Pipeline Illustration" width="100%" /></a><br />
+      <sub>06 &nbsp;·&nbsp; MLOPS &amp; LORA NLP</sub>
+      <h3>IndicSupport AI</h3>
+      Multilingual (HI/MR/Hinglish) ticket classifier benchmarking Qwen2.5 LoRA, DistilBERT ONNX INT8 (6.05ms CPU), and MLflow via FastAPI.
+      <br /><br /><sub>PYTHON &nbsp;·&nbsp; PYTORCH &nbsp;·&nbsp; MLFLOW &nbsp;·&nbsp; ONNX</sub><br /><br />
+      <a href="https://github.com/TANMAY4806w/IndicSupport_AI"><img src="./assets/button-project.svg" alt="Open IndicSupport AI" height="30" /></a>
     </td>
   </tr>
 </table>
@@ -105,7 +105,7 @@ Built domain-specific conversational systems with Hugging Face Transformers and 
 `Python` &nbsp; `FastAPI` &nbsp; `TypeScript` &nbsp; `Next.js 15/16` &nbsp; `React 19` &nbsp; `Tailwind CSS v4` &nbsp; `AssemblyAI` &nbsp; `REST APIs`
 
 **Data & delivery**<br />
-`PyTorch` &nbsp; `Scikit-Learn` &nbsp; `XGBoost` &nbsp; `PostgreSQL` &nbsp; `Supabase` &nbsp; `Redis` &nbsp; `Docker` &nbsp; `AWS EC2`
+`PyTorch` &nbsp; `Scikit-Learn` &nbsp; `MLflow` &nbsp; `LoRA / PEFT` &nbsp; `PostgreSQL` &nbsp; `Supabase` &nbsp; `Redis` &nbsp; `Docker` &nbsp; `AWS EC2`
 
 ## Education
 
